@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>𝐂𝐀 𝐍𝐈𝐓𝐈𝐍 𝐌𝐔𝐑𝐀𝐑𝐊𝐀 𝐓𝐑𝐀𝐃𝐈𝐍𝐆</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="hero">
+    <div class="glass-box">
+      <div class="profile-picture">
+        <img src="image.png" alt="Logo">
+      </div>
+      <h1 class="heading">🔥 𝐂𝐀 𝐍𝐈𝐓𝐈𝐍 𝐌𝐔𝐑𝐀𝐑𝐊𝐀 𝐓𝐑𝐀𝐃𝐈𝐍𝐆 🔥</h1>
+      <p class="tagline">India’s Trusted Trading Promotion Hub</p>
+
+      <!-- Telegram Buttons -->
+      <a href="https://t.me/+_FpwklM0MohlYTM1" class="btn telegram-btn">
+        Join on Telegram <i class="fa-brands fa-telegram"></i>
+      </a>
+      <a href="https://t.me/+_FpwklM0MohlYTM1" class="btn telegram-btn">
+        Join on Telegram <i class="fa-brands fa-telegram"></i>
+      </a>
+
+      <p class="btn-text">✔ Free Tips • ✔ 99% Accuracy • ✔ Daily Updates</p>
+      
+      <!-- Added Subscriber Count Display -->
+      <div class="sub-counter">
+        <span id="subscriber-count">0</span>+ Happy Members
+      </div>
+
+      <div class="services">
+        <div class="service">🏆 Trading MATCH ADS SETUP</div>
+        <div class="service">🏆 STOCK ADS SETUP</div>
+        <div class="service">🏆 COLOUR PREDICTION SETUP</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const target = 74028;
+    const duration = 5000;
+    const el = document.getElementById("subscriber-count");
+    
+    function counter(time) {
+      const start = performance.now();
+      function update(currentTime) {
+        const elapsed = currentTime - start;
+        const progress = Math.min(elapsed / duration, 1);
+        el.innerText = Math.floor(progress * target).toLocaleString();
+        if (progress < 1) requestAnimationFrame(update);
+      }
+      requestAnimationFrame(update);
+    }
+    counter();
+  </script>
+</body>
+</html>
